@@ -1,0 +1,9 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <application android:label="Contour EQ audio fixture">
+        <activity android:name=".ProbeActivity" android:exported="false" />
+    </application>
+    <instrumentation android:name=".AudioProbe" android:targetPackage="com.contoureq.qa"
+        android:label="Measure a controlled two-tone Android audio track" android:functionalTest="true" />
+</manifest>

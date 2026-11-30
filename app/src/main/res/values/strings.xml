@@ -1,0 +1,7 @@
+<resources>
+    <string name="play_signal">Play test signal</string>
+    <string name="stop_signal">Stop test signal</string>
+    <string name="preset_dropdown">%1$s&#160; ▾</string>
+    <string name="saved_preset_label">%1$s · Saved</string>
+    <string name="band_title">Band %1$d</string>
+</resources>
